@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>snksvc</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1rem 16px;color:#222;background:#fff}
+a{color:#0b57d0}code{font-size:.9em;overflow-wrap:anywhere}
+@media (prefers-color-scheme:dark){body{color:#e8e8e8;background:#121212}a{color:#8ab4f8}}
+</style>
+</head>
+<body>
+<h1>snksvc</h1>
+<p>snksvc (pronounced "sync service") is a self-hosted program for one person. It keeps your own tasks and calendar entries consistent across your Obsidian vault (through Dropbox), Tasks.org (through your own CalDAV server), Google Calendar and Google Tasks.</p>
+<p>You run snksvc on your own server. There are no accounts and no hosted service: nobody but you operates it, and it has no login.</p>
+<h2>Google data it uses</h2>
+<p>snksvc reads and writes the entries of the Google calendars you configure, through the Google Calendar scope <code>https://www.googleapis.com/auth/calendar</code>, and the items of the Google Tasks lists you configure, through the Google Tasks scope <code>https://www.googleapis.com/auth/tasks</code>. It uses that data only to keep your own records consistent across those services, and sends nothing to its author or to any third party.</p>
+<h2>More</h2>
+<ul>
+<li><a href="privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/sweth/snksvc">Source repository</a></li>
+</ul>
+</body>
+</html>

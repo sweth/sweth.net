@@ -1,0 +1,32 @@
+<!-- Generated from PRIVACY.md by hand; update this file whenever PRIVACY.md changes. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>snksvc privacy policy</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1rem 16px;color:#222;background:#fff}
+a{color:#0b57d0}code{font-size:.9em;overflow-wrap:anywhere}li{margin:.5rem 0}
+@media (prefers-color-scheme:dark){body{color:#e8e8e8;background:#121212}a{color:#8ab4f8}}
+</style>
+</head>
+<body>
+<h1>snksvc privacy policy</h1>
+<ol>
+<li>snksvc runs only where you install it: you run it on your own server (the design calls it Yuno, A.12), there is no operator other than you, and snksvc has no accounts.</li>
+<li>snksvc accesses the entries of the Google calendars you configure, through the Google Calendar scope <code>https://www.googleapis.com/auth/calendar</code>, and the items of the Google Tasks lists you configure, through the Google Tasks scope <code>https://www.googleapis.com/auth/tasks</code> (D.27.2.1).</li>
+<li>snksvc uses that data only to keep your own task and calendar records consistent across the services you configure, as the design describes (A.1, A.2), and for no other purpose.</li>
+<li>snksvc stores the objects it builds from that data in its State File, which lives in your Obsidian Vault in your Dropbox and is also committed each Run to the Snapshot Repo (D.23.1.1, D.23.4.1).</li>
+<li>The Snapshot Repo is a separate private git repo that you own, and it receives before and after copies of every Google Calendar entry and Google Tasks item snksvc writes (D.24.1.1).</li>
+<li>The Google OAuth refresh token is stored on your server in the environment file, whose path you configure and which is readable only by snksvc's service user and the group the design names (D.27.0.2, D.27.0.3, D.27.0.7).</li>
+<li>snksvc sends nothing to its author, to any analytics service or to any third party, and it has no way to do so.</li>
+<li>snksvc shares data only with the services you connect: Google, Dropbox and your own CalDAV server, and each receives only the records your configuration routes to it (A.14, A.20).</li>
+<li>To delete the data, remove snksvc, its State File, the Snapshot Repo and the environment file; to end all Google access, revoke the grant at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</li>
+<li>This policy lives in this repository, its published copy is at <a href="https://sweth.net/snksvc/privacy.html">https://sweth.net/snksvc/privacy.html</a>, and the repository's history is the record of its changes.</li>
+<li>To contact the author, use this repository's issue tracker.</li>
+</ol>
+<p>The source of record is <code>PRIVACY.md</code> in the <a href="https://github.com/sweth/snksvc">snksvc repository</a>.</p>
+<p><a href="./">Back to the snksvc home page</a></p>
+</body>
+</html>
